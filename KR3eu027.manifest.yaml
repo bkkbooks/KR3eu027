@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu027/v1
 canonical_location: https://kanripo.org/bkk/KR3eu027/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 醫宗金鑑
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eu027_001.yaml
     hash: sha256:8b8fba2138d6045b9b490d48e22d3969e7d8c37f4385a2a498d199189e7976bc
 table_of_contents: []
-hash: sha256:4013feed986fb209d998d1052f25f31f2903ba42eab3cb72a52d0242b700c8e2
+hash: sha256:9a4cc2c4f03f5dfdac87ca2eaa436f258e9fb6cec341d5c6551532302cee9932
